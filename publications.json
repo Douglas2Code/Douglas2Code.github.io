@@ -1,0 +1,272 @@
+[
+  {
+    "year": 2027,
+    "venue": "WACV 2027 · Accepted",
+    "title": "Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks",
+    "authors": "Wenhao Zhang, Zhongliang Zhou, John Kang, Sheng Li",
+    "area": "Pathology AI",
+    "paper_url": "https://arxiv.org/abs/2607.12278",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2026,
+    "venue": "arXiv · Preprint",
+    "title": "Contamination, Prior, or Evidence? Decomposing and Training Evidence Use in Whole-Slide Vision-Language Models",
+    "authors": "Wenhao Zhang, Zhongliang Zhou, Shiyuan Zhang, Yiqing Yang, Pinqiao Wang, Lehan Yang, Hanyin Wang, John Kang, Sheng Li",
+    "area": "Pathology AI",
+    "paper_url": "https://arxiv.org/abs/2609.32185",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2026,
+    "venue": "ISBI 2026",
+    "title": "Enhanced Diagnostic Performance via Large-Resolution Inference Optimization for Pathology Foundation Models",
+    "authors": "Mengxuan Hu, Zihan Guan, John Kang, Sheng Li, Zhongliang Zhou",
+    "area": "Pathology AI",
+    "paper_url": "https://doi.org/10.1109/ISBI61048.2026.11515587",
+    "preprint_url": "https://arxiv.org/abs/2601.12150",
+    "selected": true
+  },
+  {
+    "year": 2026,
+    "venue": "ISBI 2026",
+    "title": "DiffusionQC: Artifact Detection and Quality Control in Histopathology Images via Diffusion Model",
+    "authors": "Zhenzhen Wang, Zhongliang Zhou, Zhuoyu Wen, Jeong Hwan Kook, John B. Wojcik, John Kang",
+    "area": "Pathology AI",
+    "paper_url": "https://doi.org/10.1109/ISBI61048.2026.11515418",
+    "preprint_url": "https://arxiv.org/abs/2601.12233",
+    "selected": true
+  },
+  {
+    "year": 2026,
+    "venue": "International Journal of Geographical Information Science",
+    "title": "SpatialCausal: A Spatially-Aware Causal Inference Deep Learning Model for Out-of-Hospital Cardiac Arrest Survival Prediction",
+    "authors": "J. Zhang, L. Mu, G. Mai, A. Grundstein, Zhongliang Zhou, D. Zhang",
+    "area": "Trustworthy AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2025,
+    "venue": "NeurIPS 2025",
+    "title": "LocDiff: Identifying Locations on Earth by Diffusing in the Hilbert Space",
+    "authors": "Zhangyu Wang, Zeping Liu, Jielu Zhang, Zhongliang Zhou, Qian Cao, Nemin Wu, Lan Mu, Yang Song, Yiqun Xie, Ni Lao, Gengchen Mai",
+    "area": "Computer Vision",
+    "paper_url": "https://papers.neurips.cc/paper_files/paper/2025/hash/011864a6ed5c1e1c8f580f2578985109-Abstract-Conference.html",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2025,
+    "venue": "ICLR 2025",
+    "title": "Mind Control through Causal Inference: Predicting Clean Images from Poisoned Data",
+    "authors": "M. Hu, Z. Guan, Y. Zeng, J. Guo, Zhongliang Zhou, J. Zhang, R. Jia, A. Vullikanti, S. Li",
+    "area": "Trustworthy AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2025,
+    "venue": "Transactions on Machine Learning Research",
+    "title": "BBCaL: Black-box Backdoor Detection under the Causality Lens",
+    "authors": "M. Hu, Z. Guan, J. Guo, Zhongliang Zhou, J. Zhang, S. Li",
+    "area": "Trustworthy AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2025,
+    "venue": "International Journal of Geographical Information Science",
+    "title": "SpaCE: A Spatial Counterfactual Explainable Deep Learning Model for Predicting Out-of-Hospital Cardiac Arrest Survival Outcome",
+    "authors": "J. Zhang, M. Lan, D. Zhang, Z. Chen, J. Thapa, J. Pagán, Y. Li, G. Mai, Zhongliang Zhou",
+    "area": "Trustworthy AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2025,
+    "venue": "AAAI 2025",
+    "title": "ClinicalRAG: Automating Pharmaceutical Label Quality Control with Hierarchical RAG and Large Language Models",
+    "authors": "Q. Zhou, Zhongliang Zhou, M. Johnson, M. Ngo, F. Ferrari, J. Ma",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2024,
+    "venue": "SIGIR 2024",
+    "title": "Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation",
+    "authors": "Zhongliang Zhou, J. Zhang, Z. Guan, M. Hu, N. Lao, L. Mu, S. Li, G. Mai",
+    "area": "Computer Vision",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2024,
+    "venue": "Bioinformatics",
+    "title": "Using Explainable Machine Learning to Uncover the Kinase-Substrate Interaction Landscape",
+    "authors": "Zhongliang Zhou, W. Yeung, S. Soleymani, N. Gravel, M. Salcedo, S. Li, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btae033",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2024,
+    "venue": "Drug Discovery Today",
+    "title": "Informatic Challenges and Advances in Illuminating the Druggable Proteome",
+    "authors": "R. Taujale, N. Gravel, Zhongliang Zhou, W. Yeung, K. Kochut, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2024,
+    "venue": "AAAI 2024 · Student Abstract",
+    "title": "BadSAM: Exploring Security Vulnerabilities of SAM via Backdoor Attacks",
+    "authors": "Zihan Guan, Mengxuan Hu, Zhongliang Zhou, Jielu Zhang, Sheng Li, Ninghao Liu",
+    "area": "Trustworthy AI",
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/30448",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2024,
+    "venue": "Preprint",
+    "title": "Text2Seg: Remote Sensing Image Semantic Segmentation via Text-Guided Visual Foundation Models",
+    "authors": "J. Zhang, Zhongliang Zhou, G. Mai, M. Hu, M. Lan, S. Li",
+    "area": "Computer Vision",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "arXiv · Preprint",
+    "title": "XAI Meets Biology: A Comprehensive Review of Explainable AI in Bioinformatics Applications",
+    "authors": "Zhongliang Zhou, M. Hu, M. Salcedo, N. Gravel, W. Yeung, A. Venkat, et al., S. Li",
+    "area": "Biomedical AI",
+    "paper_url": "https://arxiv.org/abs/2312.06082",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "AJCAI 2023",
+    "title": "Aging Contrast: A Contrastive Learning Framework for Fish Re-identification Across Seasons and Years",
+    "authors": "W. Shi, Zhongliang Zhou, B. H. Letcher, N. Hitt, Y. Kanno, R. Futamura, et al., S. Li",
+    "area": "Computer Vision",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "ICML Workshop on Computational Biology · Spotlight",
+    "title": "Explaining the Blackbox: Unraveling Protein Language Model’s Learning Mechanisms for Kinase-Specific Phosphorylation Prediction",
+    "authors": "Zhongliang Zhou, W. Yeung, S. Soleymani, N. Gravel, M. Salcedo, S. Li, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "ICML Workshop on Interpretable Machine Learning in Healthcare",
+    "title": "Identifying and Intervening in Key Predictors of Out-of-Hospital Cardiac Arrest Survival Outcome Using Explainable Artificial Intelligence",
+    "authors": "J. Zhang, D. Zhang, Z. Chen, Zhongliang Zhou, G. Mai, L. Mu",
+    "area": "Trustworthy AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "Bioinformatics",
+    "title": "Phosformer: An Explainable Transformer Model for Protein Kinase-Specific Phosphorylation Predictions",
+    "authors": "Zhongliang Zhou, Wayland Yeung, Nathan Gravel, Mariah Salcedo, Saber Soleymani, Sheng Li, Natarajan Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btad046",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2023,
+    "venue": "Briefings in Bioinformatics",
+    "title": "Alignment-Free Estimation of Sequence Conservation for Identifying Functional Sites Using Protein Sequence Embeddings",
+    "authors": "W. Yeung, Zhongliang Zhou, S. Li, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2023,
+    "venue": "Briefings in Bioinformatics",
+    "title": "Tree Visualizations of Protein Sequence Embedding Space Enable Improved Functional Clustering of Diverse Protein Superfamilies",
+    "authors": "W. Yeung, Zhongliang Zhou, S. Li, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2022,
+    "venue": "IEEE BigData 2022",
+    "title": "Pigmentation-Based Visual Learning for Salvelinus fontinalis Individual Re-identification",
+    "authors": "Zhongliang Zhou, N. Hitt, B. Letcher, W. Shi, S. Li",
+    "area": "Computer Vision",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2022,
+    "venue": "PLOS ONE",
+    "title": "Functional Classification and Validation of Yeast Prenylation Motifs Using Machine Learning and Genetic Reporters",
+    "authors": "B. M. Berger, W. Yeung, A. Goyal, Zhongliang Zhou, E. R. Hildebrandt, N. Kannan, W. K. Schmidt",
+    "area": "Biomedical AI",
+    "paper_url": "https://doi.org/10.1371/journal.pone.0270128",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2021,
+    "venue": "Nature Communications",
+    "title": "Mapping the Glycosyltransferase Fold Landscape Using Interpretable Deep Learning",
+    "authors": "R. Taujale, Zhongliang Zhou, W. Yeung, K. W. Moremen, S. Li, N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": true
+  },
+  {
+    "year": 2020,
+    "venue": "eLife",
+    "title": "Deep Evolutionary Analysis Reveals the Design Principles of Fold A Glycosyltransferases",
+    "authors": "R. Taujale, A. Venkat, L. C. Huang, Zhongliang Zhou, W. Yeung, K. M. Rasheed, et al., N. Kannan",
+    "area": "Biomedical AI",
+    "paper_url": "https://doi.org/10.7554/eLife.54532",
+    "preprint_url": "",
+    "selected": false
+  },
+  {
+    "year": 2018,
+    "venue": "Current Gene Therapy",
+    "title": "Identifying Keystone Species in the Microbial Community Based on Cross-Sectional Data",
+    "authors": "M. Li, J. Zhang, B. Wu, Zhongliang Zhou, Y. Xu",
+    "area": "Biomedical AI",
+    "paper_url": "",
+    "preprint_url": "",
+    "selected": false
+  }
+]
