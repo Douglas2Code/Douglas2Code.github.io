@@ -10,3 +10,7 @@ A static adaptation of the official [al-folio](https://github.com/alshedivat/al-
 - Keep `CNAME` and `.nojekyll` in the root.
 
 The theme's original notice is included in `LICENSE-al-folio.txt`.
+
+## Research figure previews
+
+`projects.json` configures project and publication previews. Figures are rendered from the public PDFs at their original aspect ratio; the complete original figure is retained and displayed on a white canvas. Each figure links to its source and the applicable license. The two ISBI 2026 preprints are CC BY-NC-ND 4.0; the Nature Communications paper is CC BY 4.0. Figure assets are under `assets/img/projects/`. No rights to the figures are granted by the theme's MIT license.

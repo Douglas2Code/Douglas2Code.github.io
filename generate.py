@@ -6,6 +6,8 @@ from urllib.parse import quote_plus
 
 ROOT = Path(__file__).resolve().parent
 papers = json.loads((ROOT/'publications.json').read_text())
+projects = json.loads((ROOT/'projects.json').read_text())
+projects_by_paper = {p['paper_match']:p for p in projects}
 SCHOLAR = 'https://scholar.google.com/citations?user=Lq_tHEsAAAAJ&hl=en'
 LINKEDIN = 'https://www.linkedin.com/in/zhongliang-douglas-zhou-ph-d-330449192'
 GITHUB = 'https://github.com/Douglas2Code'
@@ -39,16 +41,31 @@ def page(title, heading, active, body, desc=''):
 <footer class="site-footer"><div class="container">© Zhongliang Zhou. Theme: {a('al-folio','https://github.com/alshedivat/al-folio')} · {a('MIT License','/LICENSE-al-folio.txt')}.</div></footer>
 </body></html>'''
 
-def pub(p):
+def figure(p, additional=False, thumbnail=False):
+    prefix = 'additional_' if additional else ''
+    img, alt, label, source = (p[prefix+k] for k in ('image','alt','figure','source'))
+    return f'<figure class="project-figure{" small-figure" if thumbnail else ""}"><a class="figure-link" href="{e(img)}" title="Open full-size figure"><img loading="lazy" decoding="async" src="{e(img)}" alt="{e(alt)}"></a><figcaption>{a(label,source)} · {a(p["license"],p["license_url"]) if p.get("license_url") else e(p["license"])}</figcaption></figure>'
+
+def project_card(p, details=False):
+    heading = a(p['name'],p['paper'])
+    secondary = figure(p,additional=True) if details and p.get('additional_image') else ''
+    return f'<article class="research-project" id="{e(p["key"])}">{figure(p)}<h3>{heading}</h3><p class="project-venue">{e(p["venue"])}</p><p class="project-description">{e(p["description"])}</p>{secondary}</article>'
+
+def project_grid(details=False):
+    return '<div class="research-grid">'+''.join(project_card(p,details) for p in projects)+'</div>'
+
+def pub(p, thumbnails=False):
     title = e(p['title'])
     authors = re.sub(r'(?i)\bZhongliang Zhou\b', '<strong>Zhongliang Zhou</strong>',e(p['authors']))
     url = p['paper_url'] or 'https://scholar.google.com/scholar?q='+quote_plus(p['title'])
     label = 'Paper' if p['paper_url'] else 'Scholar'
     extra = a('Preprint',p['preprint_url'],'btn btn-sm z-depth-0') if p.get('preprint_url') and p['preprint_url']!=url else ''
-    return f'<li class="pub-entry"><div class="row"><div class="col"><div class="title">{title}</div><div class="author">{authors}</div><div class="periodical"><em>{e(p["venue"])}</em>, {p["year"]}.</div><div class="links">{a(label,url,"btn btn-sm z-depth-0")} {extra}</div></div></div></li>'
+    project = projects_by_paper.get(p['title']) if thumbnails else None
+    preview = figure(project,thumbnail=True) if project else ''
+    return f'<li class="pub-entry"><div class="pub-layout{" with-preview" if project else ""}">{preview}<div class="pub-text"><div class="title">{title}</div><div class="author">{authors}</div><div class="periodical"><em>{e(p["venue"])}</em>, {p["year"]}.</div><div class="links">{a(label,url,"btn btn-sm z-depth-0")} {extra}</div></div></div></li>'
 
-def bibliography(items):
-    return '<div class="publications"><ol class="bibliography">'+''.join(pub(p) for p in items)+'</ol></div>'
+def bibliography(items, thumbnails=False):
+    return '<div class="publications"><ol class="bibliography">'+''.join(pub(p,thumbnails) for p in items)+'</ol></div>'
 
 news = [
 ('2026', 'Our data leakage audit of whole-slide image multimodal benchmarks was accepted to '+a('WACV 2027','https://wacv.thecvf.com/Conferences/2027/AcceptedPapers')+'.'),
@@ -65,20 +82,21 @@ research = [
 ('AI for biological discovery', 'Protein language models, kinase-substrate prediction, and machine learning for molecular understanding.')]
 social = ' &nbsp;·&nbsp; '.join([a('Google Scholar',SCHOLAR),a('LinkedIn',LINKEDIN),a('GitHub',GITHUB),a('ORCID','https://orcid.org/0000-0003-4471-6759')])
 portrait = '''<div class="profile float-right" id="portrait" hidden><figure><img class="img-fluid rounded z-depth-1" src="/assets/img/profile.jpg" alt="Zhongliang Zhou" loading="eager"></figure></div>'''
-intro = f'''{portrait}<div class="clearfix">
+intro = f'''<div class="about-overview"><section class="bio">{portrait}<div class="clearfix">
 <p>I develop machine learning methods for biomedical discovery, with a current focus on <strong>digital pathology, vision-language foundation models, and reliable, interpretable AI</strong>. My goal is to translate advances in AI into practical tools that address important questions in healthcare and life sciences.</p>
 <p>I am a Senior Scientist at Merck Research Laboratories. I received my Ph.D. in Computer Science from the University of Georgia, advised by {a('Natarajan Kannan','https://www.bmb.uga.edu/')} and {a('Sheng Li','https://sheng-li.org/')}.</p>
 <p>I previously worked at Microsoft Research, Norfolk Southern, and BASF. I received the Best Ph.D. Dissertation Award from the University of Georgia School of Computing.</p>
-<p class="social-links">{social}</p></div>
-<h2>news</h2><div class="news"><div class="table-responsive"><table class="table table-sm table-borderless"><tbody>'''+''.join(f'<tr><th scope="row">{e(date)}</th><td>{description}</td></tr>' for date,description in news)+'''</tbody></table></div></div>'''
+<p class="social-links">{social}</p></div></section>
+<section class="news-panel"><h2>news</h2><div class="news"><div class="table-responsive"><table class="table table-sm table-borderless"><tbody>'''+''.join(f'<tr><th scope="row">{e(date)}</th><td>{description}</td></tr>' for date,description in news)+'''</tbody></table></div></div></section></div>'''
+intro += '<section class="featured-research"><div class="section-heading"><h2>selected research</h2>'+a('All research →','/research/')+'</div>'+project_grid()+'</section>'
 intro += '<h2>selected publications</h2>'+bibliography([p for p in papers if p.get('selected')])+'<p>'+a('View all publications →','/publications/')+'</p>'
 write = lambda path,content: ((ROOT/path).parent.mkdir(parents=True,exist_ok=True),(ROOT/path).write_text(content,encoding='utf-8'))
 write('index.html',page('Zhongliang Zhou','Zhongliang Zhou','about',intro,'Senior Scientist · Merck Research Laboratories'))
 pubs = f'<p>A list of research publications. For the latest citation information, see my {a("Google Scholar profile",SCHOLAR)}.</p><label for="pub-filter" class="sr-only">Search publications</label><input type="search" id="pub-filter" placeholder="Search papers, authors, venues…" autocomplete="off"><p id="filter-status" role="status" hidden></p>'
 for year in sorted({p['year'] for p in papers},reverse=True):
-    pubs += f'<section class="pub-year"><h2 class="year">{year}</h2>'+bibliography([p for p in papers if p['year']==year])+'</section>'
+    pubs += f'<section class="pub-year"><h2 class="year">{year}</h2>'+bibliography([p for p in papers if p['year']==year], thumbnails=True)+'</section>'
 write('publications/index.html',page('Publications | Zhongliang Zhou','publications','publications',pubs))
-r = '<p>My research focuses on machine learning at the intersection of computer vision, biomedicine, and reliable AI.</p>'+''.join(f'<h2>{e(t)}</h2><p>{e(d)}</p>' for t,d in research)+'<p>See my '+a('publications','/publications/')+' for recent work.</p>'
+r = '<p>My research focuses on machine learning at the intersection of computer vision, biomedicine, and reliable AI.</p><h2>research projects</h2>'+project_grid(details=True)+'<h2>research interests</h2><div class="research-interests">'+''.join(f'<section><h3>{e(t)}</h3><p>{e(d)}</p></section>' for t,d in research)+'</div><p>See my '+a('publications','/publications/')+' for the complete publication list.</p>'
 write('research/index.html',page('Research | Zhongliang Zhou','research','research',r))
 cv = '''<p class="cv-links"><button class="print-button" id="print-page">Print / Save as PDF</button></p>
 <h2>Education</h2><p><strong>Ph.D. in Computer Science</strong><br>University of Georgia</p>

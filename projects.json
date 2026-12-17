@@ -1,0 +1,51 @@
+[
+  {
+    "key": "large-resolution",
+    "name": "High-resolution pathology inference",
+    "paper_match": "Enhanced Diagnostic Performance via Large-Resolution Inference Optimization for Pathology Foundation Models",
+    "venue": "ISBI 2026",
+    "theme": "Foundation models",
+    "description": "Spatially sparse attention and token pruning enable pathology foundation models to process larger images efficiently without sacrificing the morphology needed for downstream tasks.",
+    "image": "/assets/img/projects/large-resolution.webp",
+    "alt": "Original paper diagram of whole-slide image tokenization, spatial sparse attention and global attention guided token pruning.",
+    "figure": "Fig. 2 · Hu et al., 2026",
+    "source": "https://arxiv.org/html/2601.12150v1#S3.F2",
+    "paper": "https://arxiv.org/abs/2601.12150",
+    "license": "CC BY-NC-ND 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+    "key": "diffusionqc",
+    "name": "DiffusionQC",
+    "paper_match": "DiffusionQC: Artifact Detection and Quality Control in Histopathology Images via Diffusion Model",
+    "venue": "ISBI 2026",
+    "theme": "Computational pathology",
+    "description": "A diffusion-based approach to pathology image quality control that learns clean tissue distributions and detects artifacts as outliers, reducing the need for pixel-level annotations.",
+    "image": "/assets/img/projects/diffusionqc.webp",
+    "alt": "Original paper comparison of H&E thumbnail images, artifact annotations, DiffusionQC basic and enhanced results, and GrandQC results.",
+    "figure": "Fig. 3 · Wang et al., 2026",
+    "source": "https://arxiv.org/html/2601.12233v1#S3.F3",
+    "paper": "https://arxiv.org/abs/2601.12233",
+    "license": "CC BY-NC-ND 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "additional_image": "/assets/img/projects/diffusionqc-method.webp",
+    "additional_alt": "Original DiffusionQC latent diffusion and contrastive learning method figure.",
+    "additional_figure": "Fig. 2 · Wang et al., 2026",
+    "additional_source": "https://arxiv.org/html/2601.12233v1#S1.F2"
+  },
+  {
+    "key": "glycosyltransferase",
+    "name": "Mapping enzyme fold landscapes",
+    "paper_match": "Mapping the Glycosyltransferase Fold Landscape Using Interpretable Deep Learning",
+    "venue": "Nature Communications 2021",
+    "theme": "AI for biological discovery",
+    "description": "Interpretable deep learning and embedding-space analysis reveal patterns across glycosyltransferase fold families.",
+    "image": "/assets/img/projects/glycosyltransferase.webp",
+    "alt": "Original UMAP projection of glycosyltransferase fold types with structural illustrations and cluster-level projections.",
+    "figure": "Fig. 2 · Taujale, Zhou et al., 2021",
+    "source": "https://www.nature.com/articles/s41467-021-25975-9/figures/2",
+    "paper": "https://doi.org/10.1038/s41467-021-25975-9",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]
